@@ -1,7 +1,8 @@
 ### Hi, I'm Nikos 👋
 
-At [QRBIT](https://github.com/qrbit-labs) I build open-source software for telescopes and satellite
-tracking, and I write about my own telescope builds at [Sky Workbench](https://skyworkbench.com).
+I build open-source software for telescopes and satellite tracking, both at
+[QRBIT](https://github.com/qrbit-labs) and in my own time. I write about my telescope builds at
+[Sky Workbench](https://skyworkbench.com).
 
 - **[OpenPOGS](https://github.com/qrbit-labs/openpogs)**: closed-loop satellite tracking for portable optical ground stations
 - **Contributor** to the [INDI](https://github.com/indilib/indi/pulls?q=author%3Akarampitsos) and
