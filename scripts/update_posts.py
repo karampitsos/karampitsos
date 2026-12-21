@@ -9,7 +9,7 @@ from pathlib import Path
 
 FEED = "https://skyworkbench.com/rss.xml"
 README = Path(__file__).resolve().parent.parent / "README.md"
-LIMIT = 5
+LIMIT = 3
 BLOCK = re.compile(r"(<!-- skyworkbench:start -->\n).*?(<!-- skyworkbench:end -->)", re.S)
 
 
