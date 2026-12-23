@@ -7,7 +7,6 @@ I build open-source software for telescopes and satellite tracking, both at
 - **[OpenPOGS](https://github.com/qrbit-labs/openpogs)**: closed-loop satellite tracking for portable optical ground stations
 - **Contributor** to the [INDI](https://github.com/indilib/indi/pulls?q=author%3Akarampitsos) and
   [OnStepX](https://github.com/hjd1964/OnStepX/pulls?q=author%3Akarampitsos) telescope-control projects
-- **[EQ-3 GoTo firmware](https://github.com/karampitsos/eq3-goto-firmware)**: Arduino GoTo for a Bresser EQ-3 mount
 
 #### Latest from Sky Workbench
 
